@@ -175,7 +175,7 @@ CURRENCY_SYMBOLS_MAP = {
     "XAF": "FCFA",
     "XAG": "Ag",
     "XAU": "Au",
-    "XBT": "₿",
+    "XBT": "Ƀ",
     "XCD": "$",
     "XCG": "Cg",
     "XDR": "SDR",

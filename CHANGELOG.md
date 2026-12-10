@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - `BTC` now maps to the Bitcoin sign `₿` (U+20BF) instead of the Thai baht
-  sign `฿`, and `XBT` maps to `₿` instead of `Ƀ` so both bitcoin codes agree
+  sign `฿`
   ([#52](https://github.com/arshadkazmi42/currency-symbols/issues/52))
 
 ## [2.0.6] - 2026-08-01
