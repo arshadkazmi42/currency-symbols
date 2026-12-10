@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.7] - 2026-12-10
+
 ### Fixed
 
 - `BTC` now maps to the Bitcoin sign `₿` (U+20BF) instead of the Thai baht
@@ -64,7 +66,8 @@ Older releases predate this changelog; see the
 [git history](https://github.com/arshadkazmi42/currency-symbols/commits/master)
 and [PyPI release history](https://pypi.org/project/currency-symbols/#history).
 
-[Unreleased]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.6...HEAD
+[Unreleased]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.7...HEAD
+[2.0.7]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.4...v2.0.5
 [2.0.4]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.3...v2.0.4
