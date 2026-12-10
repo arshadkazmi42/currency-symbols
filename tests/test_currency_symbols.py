@@ -10,7 +10,7 @@ from currency_symbols._constants import CURRENCY_SYMBOLS_MAP
 KNOWN_SYMBOLS = {
     "USD": "$",
     "BTC": "₿",
-    "XBT": "Ƀ",
+    "XBT": "₿",
     "THB": "฿",
     "EUR": "€",
     "GBP": "£",

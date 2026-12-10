@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- `XBT` now maps to the Bitcoin sign `₿` (U+20BF) instead of `Ƀ`, matching
+  `BTC` ([#52](https://github.com/arshadkazmi42/currency-symbols/issues/52))
+
 ## [2.0.7] - 2026-12-10
 
 ### Fixed
