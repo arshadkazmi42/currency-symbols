@@ -22,7 +22,7 @@ CURRENCY_SYMBOLS_MAP = {
     "BOB": "$b",
     "BRL": "R$",
     "BSD": "$",
-    "BTC": "฿",
+    "BTC": "₿",
     "BTN": "Nu.",
     "BWP": "P",
     "BYN": "Br",

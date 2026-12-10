@@ -9,6 +9,9 @@ from currency_symbols._constants import CURRENCY_SYMBOLS_MAP
 # Spot checks for well-known and recently added currencies
 KNOWN_SYMBOLS = {
     "USD": "$",
+    "BTC": "₿",
+    "XBT": "Ƀ",
+    "THB": "฿",
     "EUR": "€",
     "GBP": "£",
     "INR": "₹",
