@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 CURRENCY_SYMBOLS_MAP = {
-    "AED": "د.إ",
+    "AED": "⃃",
     "AFN": "؋",
     "ALL": "L",
     "AMD": "֏",
@@ -134,7 +134,7 @@ CURRENCY_SYMBOLS_MAP = {
     "RSD": "Дин.",
     "RUB": "₽",
     "RWF": "R₣",
-    "SAR": "﷼",
+    "SAR": "⃁",
     "SBD": "$",
     "SCR": "₨",
     "SDG": "ج.س.",

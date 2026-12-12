@@ -19,6 +19,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `BOB` now maps to `Bs` instead of `$b`
 - `TMT` now maps to `m` instead of `T`
 
+### Changed
+
+- `SAR` now maps to the Saudi riyal sign (U+20C1, Unicode 17.0) instead of
+  `﷼`, and `AED` to the UAE dirham sign (U+20C3, Unicode 18.0) instead of
+  `د.إ`. Both signs are new and need recent fonts to display
+
 ## [2.0.7] - 2026-12-10
 
 ### Fixed

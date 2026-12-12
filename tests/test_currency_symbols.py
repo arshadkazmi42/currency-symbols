@@ -12,6 +12,8 @@ KNOWN_SYMBOLS = {
     "BTC": "₿",
     "XBT": "₿",
     "THB": "฿",
+    "SAR": "\u20c1",  # SAUDI RIYAL SIGN (Unicode 17.0)
+    "AED": "\u20c3",  # UAE DIRHAM SIGN (Unicode 18.0)
     "PEN": "S/",
     "KGS": "сом",
     "UZS": "soʻm",
