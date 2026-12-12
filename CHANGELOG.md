@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- `XBT` now maps to the Bitcoin sign `₿` (U+20BF) instead of `Ƀ`, matching
+  `BTC` ([#52](https://github.com/arshadkazmi42/currency-symbols/issues/52))
+- `PEN` now maps to `S/` instead of `S/.` (the symbol since the 2015 rename
+  from "nuevo sol" to "sol")
+- `KGS` now maps to `сом` and `UZS` to `soʻm`; both previously returned the
+  Bulgarian lev abbreviation `лв`
+- `CUP` now maps to `$` instead of the Philippine peso sign `₱`
+- `BOB` now maps to `Bs` instead of `$b`
+- `TMT` now maps to `m` instead of `T`
+
+### Changed
+
+- `SAR` now maps to the Saudi riyal sign (U+20C1, Unicode 17.0) instead of
+  `﷼`, and `AED` to the UAE dirham sign (U+20C3, Unicode 18.0) instead of
+  `د.إ`. Both signs are new and need recent fonts to display
+
 ## [2.0.7] - 2026-12-10
 
 ### Fixed

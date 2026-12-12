@@ -10,8 +10,16 @@ from currency_symbols._constants import CURRENCY_SYMBOLS_MAP
 KNOWN_SYMBOLS = {
     "USD": "$",
     "BTC": "₿",
-    "XBT": "Ƀ",
+    "XBT": "₿",
     "THB": "฿",
+    "SAR": "\u20c1",  # SAUDI RIYAL SIGN (Unicode 17.0)
+    "AED": "\u20c3",  # UAE DIRHAM SIGN (Unicode 18.0)
+    "PEN": "S/",
+    "KGS": "сом",
+    "UZS": "soʻm",
+    "CUP": "$",
+    "BOB": "Bs",
+    "TMT": "m",
     "EUR": "€",
     "GBP": "£",
     "INR": "₹",
