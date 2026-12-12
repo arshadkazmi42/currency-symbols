@@ -2,7 +2,7 @@
 
 from .currency_symbols import CurrencySymbols
 
-__version__ = "2.0.7"
+__version__ = "2.1.0"
 
 __all__ = [
     "CurrencySymbols"
