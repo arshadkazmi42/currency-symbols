@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `XNO` now maps to the Nano sign `Ӿ` (U+04FE)
+
 ## [2.1.0] - 2026-12-12
 
 This release changes the symbol returned for nine existing codes. If you

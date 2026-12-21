@@ -179,6 +179,7 @@ CURRENCY_SYMBOLS_MAP = {
     "XCD": "$",
     "XCG": "Cg",
     "XDR": "SDR",
+    "XNO": "Ӿ",
     "XOF": "CFA",
     "XPF": "₣",
     "YER": "﷼",
