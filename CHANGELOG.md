@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-23
+
 ### Added
 
 - `XNO` now maps to the Nano sign `Ӿ` (U+04FE)
@@ -93,7 +95,8 @@ Older releases predate this changelog; see the
 [git history](https://github.com/arshadkazmi42/currency-symbols/commits/master)
 and [PyPI release history](https://pypi.org/project/currency-symbols/#history).
 
-[Unreleased]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.7...v2.1.0
 [2.0.7]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/arshadkazmi42/currency-symbols/compare/v2.0.5...v2.0.6
