@@ -34,6 +34,7 @@ KNOWN_SYMBOLS = {
     "VES": "Bs.",
     "XAG": "Ag",
     "XAU": "Au",
+    "XNO": "Ӿ",
     "XCG": "Cg",
     "XDR": "SDR",
     "ZMK": "ZK",
